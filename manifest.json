@@ -1,0 +1,33 @@
+{
+  "name": "كارينت الهندسية - فواتير المبيعات",
+  "short_name": "كارينت الهندسية",
+  "description": "تطبيق فواتير مبيعات A4 لـ كارينت الهندسية (لوحات تحكم - تمديدات كهربائية - استشارات) مع تفقيط تلقائي وحفظ محلي.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#262626",
+  "theme_color": "#D90404",
+  "icons": [
+    {
+      "src": "./app-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
